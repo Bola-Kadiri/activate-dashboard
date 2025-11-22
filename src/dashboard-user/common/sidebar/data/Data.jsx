@@ -1,6 +1,6 @@
-import dashboard_icon from '../../../assets/Box 12.png'
-import distribution_icon from '../../../assets/share-2.png'
-import save_item_icon from '../../../assets/Love.png'
+import dashboard_icon from '../../../../assets/dashboard.png'
+import distribution_icon from '../../../../assets/share-2.png'
+import save_item_icon from '../../../../assets/Love.png'
 
 
  const Data = [

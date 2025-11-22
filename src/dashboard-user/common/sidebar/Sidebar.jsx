@@ -1,28 +1,33 @@
-import dashboard_icon from '../../../assets/Box 12.png'
-import distribution_icon from '../../../assets/share-2.png'
-import save_item_icon from '../../../assets/Love.png'
+import Data from '../sidebar/data/Data'
+import {Link} from 'react-router-dom'
+import MenuIcon from '@mui/icons-material/Menu';
+import logo from '../../../assets/Group 33690.png'
 
+import './Sidebar.css'
 
- const Data = [
-    {
-        id: 1,
-        icon: dashboard_icon,
-        heading: "Dashboard",
-        path: '/dashboard'
-    },
-    {
-        id: 2,
-        icon: distribution_icon,
-        heading: "Distributions",
-        path: '/distribution'
-    },
-     {
-        id: 3,
-        icon: save_item_icon,
-        heading: "Save Item",
-        path: '/save-item'
-    },
+const Sidebar =()=>{
+    return(
+        <div className='container'>
+            <img src={logo} alt=""  className='logo'/>
+            <div className='bar' style={{display: "none"}}>
+                <MenuIcon/>
+            </div>
+            {Data.map((item)=>{
+                return(
+                    <div key={item.id} className='inner-elemet'>
+                        <div className='sidebar'>
+                            
+                             <Link to={item.path} className='new'>
+                             <img src={item.icon} alt="icon-image" />
+                             <div>{item.heading}</div>
+                             </Link> 
+                        </div>
+                        
+                    </div>
+                )
+            })}
+        </div>
+    )
+}
 
-]
-
-export default Data
+export default Sidebar
