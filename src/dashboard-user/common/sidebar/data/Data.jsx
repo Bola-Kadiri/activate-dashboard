@@ -8,13 +8,13 @@ import save_item_icon from '../../../../assets/Love.png'
         id: 1,
         icon: dashboard_icon,
         heading: "Dashboard",
-        path: '/dashboard'
+        path: '/'
     },
     {
         id: 2,
         icon: distribution_icon,
         heading: "Distributions",
-        path: '/distribution'
+        path: '/dist'
     },
      {
         id: 3,
